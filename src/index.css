@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-obsidian: #0B0F17;
+  --color-obsidian-elevated: #121826;
+  --color-aluminum-50: #F8FAFC;
+  --color-aluminum-100: #F1F4F8;
+  --color-aluminum-200: #E2E7EE;
+  --color-aluminum-300: #CBD3DF;
+  --color-crimson: #C8141B;
+  --color-crimson-hover: #A60F15;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #0B0F17;
+    color: #0F172A;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle architectural blueprint grid for dark surfaces */
+.bg-arch-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Subtle brushed aluminum texture on light neutral surfaces */
+.bg-brushed-aluminum {
+  background:
+    linear-gradient(180deg, #F5F7FA 0%, #ECEFF4 50%, #F4F6F9 100%);
+}
+
+/* Infinite horizontal marquee for client logos */
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-marquee {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+    justify-content: center;
+  }
+
+  .marquee-duplicate {
+    display: none;
+  }
+}

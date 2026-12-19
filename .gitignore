@@ -1,0 +1,19 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Raw legacy scrape & local agent config
+legacy-site/
+.agent/
+
+# Environment & logs
+.env
+.env.*
+*.log
+
+# macOS & editors
+.DS_Store
+.vscode/
+.idea/
