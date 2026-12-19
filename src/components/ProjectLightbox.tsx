@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight, MessageCircle, X } from 'lucide-react';
-import { COMPANY_INFO, type GalleryImage } from '../data/siteData';
+import type { GalleryImage } from '../data/siteData';
 
 export interface LightboxState {
   title: string;
@@ -192,13 +192,15 @@ export function ProjectLightbox({
             onClick={(e) => e.stopPropagation()}
           >
             <a
-              href={COMPANY_INFO.whatsappUrl}
+              href={`https://wa.me/573164674271?text=${encodeURIComponent(
+                `Hola, me interesa cotizar una solución similar al proyecto ${lightbox.title}.`
+              )}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 rounded-md bg-[#C8141B] px-5 py-2.5 text-sm font-semibold text-white"
+              className="inline-flex items-center gap-2 rounded-md bg-[#C8141B] px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#A60F15] transition-colors duration-150"
             >
               <MessageCircle className="h-4 w-4" />
-              <span>Cotizar por WhatsApp</span>
+              <span>Cotizar similar por WhatsApp</span>
             </a>
           </div>
         </motion.div>

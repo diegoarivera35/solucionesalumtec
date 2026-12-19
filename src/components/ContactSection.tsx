@@ -75,9 +75,12 @@ export function ContactSection() {
   )}`;
 
   return (
-    <section id="contacto" className="relative bg-white py-20 lg:py-28">
+    <section id="contacto" className="relative scroll-mt-20 bg-white py-20 lg:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="max-w-2xl">
+          <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.16em] text-[#C8141B] mb-2.5">
+            04 · Cotización y planta
+          </p>
           <h2 className="font-[var(--font-display)] text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-slate-900">
             Cotiza tu proyecto o visita nuestra fábrica en Bogotá
           </h2>
@@ -90,7 +93,7 @@ export function ContactSection() {
         <div className="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           {/* Quote Request Form */}
           <div className="lg:col-span-6 rounded-xl bg-slate-50 border border-slate-200/90 p-6 sm:p-8 shadow-[0_10px_30px_rgba(15,23,42,0.04)]">
-            <h3 className="font-[var(--font-display)] text-base font-bold text-slate-900">
+            <h3 className="font-[var(--font-display)] text-xl font-bold text-slate-900">
               Solicitud de cotización
             </h3>
             <p className="mt-1 text-sm text-slate-600">

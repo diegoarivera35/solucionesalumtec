@@ -5,10 +5,10 @@ export interface GalleryImage {
 
 export type ProjectCategory =
   | 'Todos'
-  | 'Institucional y Salud'
   | 'Comercial'
+  | 'Institucional'
   | 'Educativo'
-  | 'Residencial y Corporativo';
+  | 'Residencial';
 
 export interface ProjectItem {
   id: string;
@@ -36,8 +36,7 @@ export interface ClientLogo {
   name: string;
   logo: string;
   url: string;
-  /** Some legacy PNG logos are dark charcoal while others are white; normalize all on dark surface */
-  invertOnDark: boolean;
+  heightClass: string;
 }
 
 export const COMPANY_INFO = {
@@ -84,31 +83,31 @@ export const CLIENT_LOGOS: ClientLogo[] = [
     name: 'Amarilo',
     logo: '/images/clients/amarilo.png',
     url: 'https://www.amarilo.com.co/',
-    invertOnDark: false,
+    heightClass: 'h-11 sm:h-12',
   },
   {
     name: 'INCOL',
     logo: '/images/clients/incol.png',
     url: 'https://incol.com.co/',
-    invertOnDark: true,
+    heightClass: 'h-8 sm:h-9',
   },
   {
     name: 'Tríada',
     logo: '/images/clients/triada.png',
     url: 'https://www.triada.com.co/',
-    invertOnDark: false,
+    heightClass: 'h-10 sm:h-11',
   },
   {
     name: 'Coninsa',
     logo: '/images/clients/coninsa.png',
     url: 'https://www.coninsa.co/',
-    invertOnDark: true,
+    heightClass: 'h-8 sm:h-9',
   },
   {
     name: 'Constructora Obreval',
     logo: '/images/clients/obreval.png',
     url: 'https://www.obreval.com/',
-    invertOnDark: true,
+    heightClass: 'h-9 sm:h-10',
   },
 ];
 
@@ -276,10 +275,10 @@ export const PROJECTS: ProjectItem[] = [
     id: 'aeropuerto-business',
     name: 'Aeropuerto Business - REM',
     location: 'Bogotá',
-    category: 'Residencial y Corporativo',
+    category: 'Comercial',
     summary:
       'Instalación de fachadas en vidrio templado con serigrafía y montaje de gran altura mediante equipos manlift y andamios certificados.',
-    cover: '/images/projects/aeropuerto-business/cover.png',
+    cover: '/images/projects/aeropuerto-business/02-instalacion-fachadas.jpg',
     images: [
       {
         src: '/images/projects/aeropuerto-business/01-vidrio-templado-serigrafia.jpg',
@@ -307,10 +306,10 @@ export const PROJECTS: ProjectItem[] = [
     id: 'compensar-153',
     name: 'Compensar 153',
     location: 'Bogotá',
-    category: 'Institucional y Salud',
+    category: 'Institucional',
     summary:
       'Carpintería arquitectónica en aluminio, vidrio templado con serigrafía, divisiones con película frost y acabados en acero.',
-    cover: '/images/projects/compensar-153/cover.png',
+    cover: '/images/projects/compensar-153/05-vidrio-templado-serigrafia.jpg',
     images: [
       {
         src: '/images/projects/compensar-153/01-vidrio-pelicula-frost.jpg',
@@ -452,7 +451,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'compensar-cll26-suba',
     name: 'Compensar Cll 26 y Suba',
     location: 'Bogotá',
-    category: 'Institucional y Salud',
+    category: 'Institucional',
     summary:
       'Ventanería exterior, fachadas, cubículos en vidrio templado, barandas en vidrio y aluminio, puertas batientes, correderas en acero y puertas tipo banco.',
     cover: '/images/projects/compensar-cll26-suba/cover.png',
@@ -554,7 +553,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'moraika',
     name: 'Moraika',
     location: 'Bogotá',
-    category: 'Residencial y Corporativo',
+    category: 'Residencial',
     summary:
       'Barandas para escaleras en acero inoxidable, pasamanos en aluminio, divisiones interiores en vidrio, ventanales exteriores y puertas tipo banco.',
     cover: '/images/projects/moraika/cover.png',
@@ -605,7 +604,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'el-prado',
     name: 'El Prado',
     location: 'Bogotá',
-    category: 'Institucional y Salud',
+    category: 'Residencial',
     summary:
       'Barandas reforzadas en acero, persianas arquitectónicas, puertas de emergencia con cierre antipánico, puertas corredizas y barandas en aluminio y vidrio.',
     cover: '/images/projects/el-prado/cover.png',
@@ -706,7 +705,7 @@ export const PROJECTS: ProjectItem[] = [
     id: 'creta-santorini',
     name: 'Creta - Santorini',
     location: 'Girardot',
-    category: 'Residencial y Corporativo',
+    category: 'Residencial',
     summary:
       'Ventanería residencial en aluminio, sistemas corredizos de suave deslizamiento y puertas de gran apertura para balcones.',
     cover: '/images/projects/creta-santorini/cover.png',
@@ -733,8 +732,8 @@ export const PROJECTS: ProjectItem[] = [
 
 export const PROJECT_CATEGORIES: ProjectCategory[] = [
   'Todos',
-  'Institucional y Salud',
   'Comercial',
+  'Institucional',
   'Educativo',
-  'Residencial y Corporativo',
+  'Residencial',
 ];

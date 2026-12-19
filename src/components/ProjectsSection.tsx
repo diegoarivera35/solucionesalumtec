@@ -21,11 +21,17 @@ export function ProjectsSection({ onOpenGallery }: ProjectsSectionProps) {
       : PROJECTS.filter((project) => project.category === selectedCategory);
 
   return (
-    <section id="proyectos" className="relative bg-white py-20 lg:py-28 border-b border-slate-200">
+    <section
+      id="proyectos"
+      className="relative scroll-mt-20 bg-white py-20 lg:py-28 border-b border-slate-200"
+    >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Header + Filter Controls */}
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-8">
           <div className="max-w-2xl">
+            <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.16em] text-[#C8141B] mb-2.5">
+              02 · Portafolio en obra
+            </p>
             <h2 className="font-[var(--font-display)] text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-slate-900">
               Proyectos ejecutados en Colombia
             </h2>
@@ -38,7 +44,7 @@ export function ProjectsSection({ onOpenGallery }: ProjectsSectionProps) {
           <div
             role="tablist"
             aria-label="Filtrar proyectos por sector"
-            className="inline-flex flex-wrap rounded-lg bg-slate-100 p-1.5 border border-slate-200 self-start lg:self-auto"
+            className="inline-flex flex-wrap lg:flex-nowrap rounded-lg bg-slate-100 p-1.5 border border-slate-200 self-start lg:self-auto shrink-0"
           >
             {PROJECT_CATEGORIES.map((category) => {
               const isActive = category === selectedCategory;
@@ -126,7 +132,7 @@ export function ProjectsSection({ onOpenGallery }: ProjectsSectionProps) {
                   <div className="p-6 flex flex-col flex-1 justify-between bg-white">
                     <div>
                       <div className="flex items-baseline justify-between gap-3">
-                        <h3 className="font-[var(--font-display)] text-base font-bold text-slate-900 group-hover:text-[#C8141B] transition-colors duration-150">
+                        <h3 className="font-[var(--font-display)] text-xl font-bold text-slate-900 group-hover:text-[#C8141B] transition-colors duration-150">
                           {project.name}
                         </h3>
                       </div>

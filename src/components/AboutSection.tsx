@@ -24,12 +24,15 @@ export function AboutSection() {
   return (
     <section
       id="nosotros"
-      className="relative bg-brushed-aluminum py-20 lg:py-28 border-b border-slate-200"
+      className="relative scroll-mt-20 bg-brushed-aluminum py-20 lg:py-28 border-b border-slate-200"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         {/* Heading + Architectural Visual Showcase */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
           <div className="lg:col-span-6">
+            <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.16em] text-[#C8141B] mb-2.5">
+              03 · Nuestra empresa
+            </p>
             <h2 className="font-[var(--font-display)] text-3xl sm:text-4xl font-bold tracking-[-0.025em] text-slate-900">
               Respaldo técnico, cumplimiento y proyección hacia 2030
             </h2>
@@ -84,7 +87,7 @@ export function AboutSection() {
                   <Icon className="h-5 w-5 text-[#C8141B]" />
                 </div>
 
-                <h3 className="mt-6 font-[var(--font-display)] text-base font-bold text-slate-900">
+                <h3 className="mt-6 font-[var(--font-display)] text-xl font-bold text-slate-900">
                   {pillar.data.title}
                 </h3>
 

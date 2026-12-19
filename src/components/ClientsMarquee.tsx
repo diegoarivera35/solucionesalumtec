@@ -37,15 +37,13 @@ export function ClientsMarquee() {
                   rel="noopener noreferrer"
                   tabIndex={copyIdx > 0 ? -1 : 0}
                   title={client.name}
-                  className="group flex h-16 items-center justify-center opacity-75 hover:opacity-100 transition-opacity duration-200 shrink-0"
+                  className="group flex h-16 items-center justify-center opacity-85 hover:opacity-100 transition-opacity duration-200 shrink-0"
                 >
                   <img
                     src={client.logo}
                     alt={client.name}
                     loading="lazy"
-                    className={`h-10 sm:h-12 w-auto max-w-[180px] object-contain transition-transform duration-200 group-hover:scale-105 ${
-                      client.invertOnDark ? 'brightness-0 invert' : ''
-                    }`}
+                    className={`${client.heightClass} w-auto max-w-[180px] object-contain brightness-0 invert transition-transform duration-200 group-hover:scale-105`}
                   />
                 </a>
               ))}

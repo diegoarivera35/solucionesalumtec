@@ -7,7 +7,7 @@ export function HeroSection() {
   return (
     <section
       id="inicio"
-      className="relative min-h-[100svh] bg-[#0B0F17] text-white overflow-hidden flex items-center pt-24 pb-16 lg:pt-20 lg:pb-12"
+      className="relative min-h-[560px] lg:min-h-[74vh] lg:max-h-[740px] bg-[#0B0F17] text-white overflow-hidden flex items-center pt-24 pb-12 lg:pt-24 lg:pb-14"
     >
       {/* Architectural dark studio backdrop */}
       <div className="pointer-events-none absolute inset-0 bg-arch-grid opacity-70" />
@@ -20,7 +20,7 @@ export function HeroSection() {
       />
 
       <div className="relative mx-auto max-w-7xl w-full px-5 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 items-center">
           {/* Left Column: Architectural Typography + Value Prop + Dual CTAs */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -28,18 +28,22 @@ export function HeroSection() {
             transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6 xl:col-span-6 flex flex-col items-start text-left"
           >
-            <h1 className="font-[var(--font-display)] text-[clamp(2.75rem,6vw,4.75rem)] font-bold leading-[1.02] tracking-[-0.035em] text-white">
+            <p className="text-xs sm:text-[13px] font-semibold uppercase tracking-[0.18em] text-[#E63940] mb-3.5">
+              CARPINTERÍA ARQUITECTÓNICA · BOGOTÁ, COLOMBIA
+            </p>
+
+            <h1 className="font-[var(--font-display)] text-[clamp(2.5rem,5.4vw,4.35rem)] font-bold leading-[1.03] tracking-[-0.035em] text-white">
               Tecnología y Calidad Duraderas
             </h1>
 
-            <div className="mt-6 h-1 w-16 bg-[#C8141B]" />
+            <div className="mt-5 h-1 w-16 bg-[#C8141B]" />
 
-            <p className="mt-6 text-base sm:text-lg leading-relaxed text-slate-300 max-w-[54ch]">
+            <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-300 max-w-[54ch]">
               {COMPANY_INFO.heroDescription} Fabricación, ingeniería e instalación arquitectónica
               desde Bogotá para las principales constructoras de Colombia.
             </p>
 
-            <div className="mt-9 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
+            <div className="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 w-full sm:w-auto">
               <a
                 href="#proyectos"
                 className="inline-flex items-center justify-center gap-2.5 rounded-md bg-[#C8141B] px-7 py-3.5 text-base font-semibold text-white hover:bg-[#A60F15] transition-colors duration-150 shadow-[0_12px_32px_rgba(200,20,27,0.35)]"
@@ -67,7 +71,7 @@ export function HeroSection() {
             transition={{ duration: 0.7, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6 xl:col-span-6 flex items-center justify-center"
           >
-            <div className="relative w-full h-[400px] sm:h-[490px] lg:h-[600px] max-w-[640px] bg-transparent border-0 shadow-none">
+            <div className="relative w-full h-[360px] sm:h-[430px] lg:h-[500px] max-w-[600px] bg-transparent border-0 shadow-none">
               <AlumtecLogo3D />
             </div>
           </motion.div>
